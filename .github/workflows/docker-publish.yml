@@ -1,4 +1,4 @@
-name: Build & Push WordPress image to GHCR
+﻿name: Build & Push WordPress image to GHCR
 
 on:
   push:
